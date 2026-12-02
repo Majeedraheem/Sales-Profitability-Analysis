@@ -2,7 +2,7 @@
 
 I built five Tableau views to help a retail team identify where strong sales mask losses and decide which products, markets, and discount bands to investigate first. I compared sales and profit by product subcategory, then used regional, discount, monthly, and geographic views to examine where the losses appeared.
 
-**Main finding.** Tables ranked fourth in sales in the dashboard, at approximately $208,000, and showed the largest loss, about $17,800. That implies a profit margin of approximately **−8.5%**.
+**Main finding.** Tables ranked fourth in sales in the dashboard, at approximately **$208,000**, and showed the largest loss, about **$17,800**. That implies a profit margin of approximately **−8.5%**.
 
 ## What I found
 
