@@ -1,40 +1,47 @@
 # Sales and Profitability Analysis | Tableau
 
-**Tables ranked fourth in sales among the product subcategories shown, yet recorded the largest loss.** This analysis uses Tableau to examine where those losses were concentrated and how profit varied with discounts.
+I built five Tableau views to help a retail team identify where strong sales mask losses and decide which products, markets, and discount bands to investigate first. I compared sales and profit by product subcategory, then used regional, discount, monthly, and geographic views to examine where the losses appeared.
 
-## Key findings
+**Main finding.** Tables ranked fourth in sales in the dashboard, at approximately $208,000, and showed the largest loss, about $17,800. That implies a profit margin of approximately **−8.5%**.
 
-| Finding | What it means |
-| --- | --- |
-| **About $208K in sales and $17.8K in losses** | Tables had an implied profit margin of approximately **−8.5%**. Margin is total profit divided by total sales. These figures are estimates from the dashboard screenshot. |
-| **West was profitable for Tables** | Central, East, and South showed losses. The East appears to have the largest Tables loss in the regional view and is the first place to investigate. |
-| **Higher discounts were associated with lower profit** | The discount scatterplot shows a downward relationship in the displayed view. Product mix and costs would need to be checked before attributing losses to discounting. |
-| **The monthly view shows a sharp loss late in 2023** | Compare that period’s orders, discounts, and product mix with earlier months to investigate the decline. |
+## What I found
 
-![Sales by product subcategory, colored by profit](Images/Sales_Profit.jpg)
+### Tables sold well and still lost money
 
-## Recommended next step
+I ranked subcategories by sales and used color to show profit. The Tables bar is fourth by sales, while its color is at the negative end of the profit scale. This view helps explain why sales alone can miss a margin problem.
 
-Start with Tables orders in the East. Compare sales, profit, and profit margin by product and discount band. Use the West as a reference after checking that the product mix is comparable. If losses are concentrated in particular products or discount bands, test a targeted pricing change and track profit, sales, and order volume.
+![Tableau sales by subcategory with profit indicated by color](Images/Sales_Profit.jpg)
 
-## Dashboard views
+### Tables were profitable in the West
 
-### Sales and profit by region
+The regional view shows losses for Tables in Central, East, and South, and positive profit in the West. The East appears to have the largest Tables loss. That makes it a starting point for an order-level review and gives the team a profitable region to compare after checking product mix.
 
-![Sales and profit by product subcategory and region](Images/Sales_Profit_ByRegion.jpg)
+![Tableau sales and profit by subcategory and region](Images/Sales_Profit_ByRegion.jpg)
 
-### Profit and discount
+### Higher discounts coincided with lower profit
 
-![Scatterplot showing profit versus discount](Images/Discount_Effect.jpg)
+The scatterplot shows a downward relationship between discount and profit in the displayed view. The pattern supports comparing products within the same region and discount band, with product costs and mix taken into account.
 
-### Monthly profit trend
+![Tableau scatterplot of profit versus discount](Images/Discount_Effect.jpg)
 
-![Monthly profit trend and values](Images/Profit_Trend_Years.jpg)
+### A late-2023 loss stands out in the monthly view
 
-### Profit by state or province and city
+The monthly profit view shows a sharp dip late in 2023. Use that period to narrow the order review and compare product mix, discounts, and costs with surrounding months.
 
-![Maps showing profit by state or province and city](Images/Profit_Region_City.jpg)
+![Tableau monthly profit trend and monthly profit bars](Images/Profit_Trend_Years.jpg)
 
-## Data and tools
+### Geographic views help narrow the investigation
 
-The Tableau views show sales, profit, discounts, and quantity across product subcategories, regions, and customer segments. This repository contains five dashboard screenshots. The source dataset and Tableau workbook are needed to reproduce the analysis and confirm the exact totals.
+The state or province map and city map show how the displayed profit varies within larger regions. These views help identify markets for a more detailed order review.
+
+![Tableau profit maps by state or province and city](Images/Profit_Region_City.jpg)
+
+## How I checked the findings
+
+I read the sales ranking from bar order and axis labels, checked profit against the color legends, and compared the direction of Tables profit across the regional panels. I calculated approximate profit margin as total profit divided by total sales using the values visible in the overview.
+
+The repository contains the five exported Tableau screenshots. Exact totals, filter settings, and order-level explanations require the source data and Tableau workbook. The discount finding is an observed association.
+
+## What action this supports
+
+Start with Tables orders in the East. Compare product-level sales, profit, margin, and order volume by discount band. Use comparable products in the West as a reference. If losses cluster in specific products or discount bands, test a targeted pricing change and track margin, sales, and order volume.
